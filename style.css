@@ -256,7 +256,7 @@ header {
   }
 
   /* Les libellés peuvent passer à la ligne : évite le débordement
-     horizontal sur les petits écrans (4 liens dont "Yoga Noisy-le-Grand") */
+     horizontal sur les petits écrans (liens longs comme "Yoga Noisy-le-Grand") */
   .nav-links a {
     flex: 1;
     text-align: center;
@@ -421,7 +421,7 @@ header {
 }
 
 /* Grille des tarifs : s'adapte au nombre de cartes (2, 3 ou 4 par ligne).
-   Une carte .featured occupe toute la largeur (page Gagny). */
+   Une carte .featured occupe toute la largeur. */
 .features.pricing {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
 }

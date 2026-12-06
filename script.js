@@ -129,8 +129,8 @@
        NAV : lien actif
        ============================================ */
 
-    // Ignore "index.html", ".html" et le "/" final pour que /location/yoga-gagny,
-    // /location/yoga-gagny.html et /location/yoga-gagny/ soient équivalents
+    // Ignore "index.html", ".html" et le "/" final pour que /location/yoga-noisy-le-grand,
+    // /location/yoga-noisy-le-grand.html et /location/yoga-noisy-le-grand/ soient équivalents
     function normalizePath(path) {
         let normalized = path.toLowerCase().replace(/index\.html$/, '').replace(/\.html$/, '');
         if (normalized.length > 1) normalized = normalized.replace(/\/+$/, '');
